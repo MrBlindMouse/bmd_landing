@@ -340,6 +340,32 @@
 		color: color-mix(in lch, var(--color-ink) 88%, var(--color-canvas));
 	}
 
+	.legal-doc section + section {
+		margin-top: 1.75rem;
+		padding-top: 1.75rem;
+		border-top: 1px solid color-mix(in lch, var(--color-ink) 8%, transparent);
+	}
+
+	.legal-doc h2 {
+		font-size: 1.0625rem;
+		text-transform: none;
+		letter-spacing: -0.01em;
+	}
+
+	.legal-doc h3 {
+		margin-top: 1rem;
+		font-size: 1rem;
+	}
+
+	.legal-doc h2 + p,
+	.legal-doc h3 + p {
+		margin-top: 0.5rem;
+	}
+
+	.legal-doc ul {
+		max-width: 65ch;
+	}
+
 	.footer__credit {
 		margin-top: 0.35rem;
 	}

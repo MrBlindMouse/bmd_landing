@@ -9,7 +9,11 @@ curl -fsSL https://bmd-studios.com/llm.txt
 - https://bmd-studios.com/para-scope/
 - https://bmd-studios.com/portico/
 - https://bmd-studios.com/marked/
+- https://bmd-studios.com/marked/privacy/
 - https://bmd-studios.com/oshkelosh/
+- https://bmd-studios.com/rhino-scripts/
+- https://bmd-studios.com/chrome-extensions/
+- https://bmd-studios.com/obsidian-plugins/
 
 ## Portico — agent docs (Markdown, curl)
 Published manual only (mirror of Portico docs/manual/). Other framework docs are on GitHub at your module tag.
